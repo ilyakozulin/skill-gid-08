@@ -1,0 +1,4 @@
+site_name: skill-gid-08
+docs_dir: docs
+theme:
+  name: readthedocs
